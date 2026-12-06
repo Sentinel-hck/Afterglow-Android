@@ -59,6 +59,10 @@ jobs:
         run: |
           if [ -f build.log ]; then
             {
+              echo '### Kotlin hatalari (e: satirlari)'
+              echo '```'
+              grep -E '^e: ' build.log | sed 's#file:///home/runner/work/[^/]*/[^/]*/##' | head -n 40 || true
+              echo '```'
               echo '### Derleme hatasi - son 80 satir'
               echo '```'
               tail -n 80 build.log
