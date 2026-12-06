@@ -189,7 +189,7 @@ fun HomeScreen(vm: Vm, accent: Color, pickPhoto: (String) -> Unit) {
             for ((name, col) in THEMES) {
                 Box(
                     Modifier.padding(start = 6.dp).size(if (name == vm.theme) 24.dp else 18.dp)
-                        .clip(CircleShape).background(col).clickable { vm.setTheme(name) }
+                        .clip(CircleShape).background(col).clickable { vm.changeTheme(name) }
                 )
             }
         }

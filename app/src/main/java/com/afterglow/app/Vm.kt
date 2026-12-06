@@ -121,7 +121,7 @@ class Vm(app: Application) : AndroidViewModel(app) {
         go("list")
     }
 
-    fun setTheme(name: String) {
+    fun changeTheme(name: String) {
         theme = name
         store.saveTheme(name)
     }
